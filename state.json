@@ -1,6 +1,6 @@
 {
  "__checked__": {
-  "에픽폴리오 비교과": 1796029843.6337984
+  "에픽폴리오 비교과": 1796079625.8537912
  },
  "대학공지사항": {
   "893540": {
@@ -1797,6 +1797,14 @@
    "title": "2026학년도 맞춤형 온라인 심리검사 신입생 대상 IESS 통합 스트레스검사",
    "url": "https://epic.seoultech.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do"
   },
+  "76c7204dd9bdf6ef": {
+   "applied": "0/200명",
+   "date": "2026.12.01 00:00 ~ 2026.12.21 23:59",
+   "org": "교수학습개발센터",
+   "target": "전체",
+   "title": "2026-3-러닝코어-수학(미적분)",
+   "url": "https://epic.seoultech.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do"
+  },
   "7c11c2040dfa9ab6": {
    "applied": "0/400명",
    "date": "2026.11.02 00:00 ~ 2026.11.16 23:59",
@@ -1811,6 +1819,22 @@
    "org": "취업진로본부",
    "target": "전체",
    "title": "2026학년도 자기주도형 취업준비 프로그램(취업의 발견)",
+   "url": "https://epic.seoultech.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do"
+  },
+  "7d070f7b54481716": {
+   "applied": "1/200명",
+   "date": "2026.12.01 00:00 ~ 2026.12.21 23:59",
+   "org": "교수학습개발센터",
+   "target": "전체",
+   "title": "2026-3-러닝코어-영어(TOEIC)",
+   "url": "https://epic.seoultech.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do"
+  },
+  "7d5ed404986c71e6": {
+   "applied": "0/200명",
+   "date": "2026.12.01 00:00 ~ 2026.12.21 23:59",
+   "org": "교수학습개발센터",
+   "target": "전체",
+   "title": "2026-3-러닝코어-인공지능(정보)",
    "url": "https://epic.seoultech.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do"
   },
   "83a6044da00cfed7": {
@@ -1835,6 +1859,14 @@
    "org": "건설시스템공학과",
    "target": "공과대학, 건설시스템공학과, 전체",
    "title": "2026년 건설시스템공학과 직무특강",
+   "url": "https://epic.seoultech.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do"
+  },
+  "8ea184c179d44cba": {
+   "applied": "0/200명",
+   "date": "2026.12.01 00:00 ~ 2026.12.21 23:59",
+   "org": "교수학습개발센터",
+   "target": "전체",
+   "title": "2026-3-러닝코어-수학(기하)",
    "url": "https://epic.seoultech.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do"
   },
   "98d396fd8c488f97": {
@@ -1883,6 +1915,14 @@
    "org": "교수학습개발센터",
    "target": "전체",
    "title": "2026-2-러닝코어-인공지능(정보)",
+   "url": "https://epic.seoultech.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do"
+  },
+  "af0d01bd9e05711e": {
+   "applied": "0/200명",
+   "date": "2026.12.01 00:00 ~ 2026.12.21 23:59",
+   "org": "교수학습개발센터",
+   "target": "전체",
+   "title": "2026-3-러닝코어-과학(물리학1)",
    "url": "https://epic.seoultech.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmList.do"
   },
   "b365f78996b85505": {
