@@ -1,6 +1,6 @@
 {
  "__checked__": {
-  "에픽폴리오 비교과": 1797390285.3397527
+  "에픽폴리오 비교과": 1797393945.3148403
  },
  "대학공지사항": {
   "893540": {
@@ -1445,7 +1445,6 @@
    "url": "https://www.seoultech.ac.kr/service/info/notice/?do=commonview&searchtext=&searchtype=-1&nowpage=1&bnum=4691&bidx=898465&qidx=4691&cate=10&allboard=false&nowpage=1"
   },
   "898466": {
-   "body": "",
    "date": "2026-12-04",
    "hash": "4d85fd268bbe4b4f",
    "title": "중앙도서관 리모델링 공사에 따른 일부 자료실 휴실 안내 (12/22~ 3층 휴실)",
@@ -1582,6 +1581,13 @@
    "hash": "cd73c52c73cbe887",
    "title": "[THE-BEAR] 행정학과 'PSAT 실전 기출문제 풀이 및 해설 특강' 개최 (12/23)",
    "url": "https://www.seoultech.ac.kr/service/info/notice/?do=commonview&searchtext=&searchtype=-1&nowpage=1&bnum=4691&bidx=898771&qidx=4691&cate=10&allboard=false&nowpage=1"
+  },
+  "898774": {
+   "body": "* 2단계 인증 등록 화면은 2027.1.4(월) 시행일부터 표시됩니다.\n웹메일 로그인 2단계 인증 시행 안내\n웹메일에 2단계 인증이 적용됩니다.\n적용 일시\n2027. 1. 4.(월) 오전 9시\n등록 시점\n적용 일시 이후 Google Authenticator(구글 OTP)를 등록해 주세요.\n인증 방법\n구글 OTP로만 인증할 수 있습니다.\n* 1/4 09:00 이후 웹메일에서 등록 페이지가 뜨지 않거나 스마트기기를 변경해 'OTP 초기화'가 필요한 경우 아래 문의처로 연락해 주세요.\n문의처: 정보전산원 02-970-9065",
+   "date": "2026-12-16",
+   "hash": "08e2d7056ead3b2e",
+   "title": "[정보전산원] 웹메일) 로그인 2단계 인증 시행 안내[적용 일정:1. 4.(월)]",
+   "url": "https://www.seoultech.ac.kr/service/info/notice/?do=commonview&searchtext=&searchtype=-1&nowpage=1&bnum=4691&bidx=898774&qidx=4691&cate=10&allboard=false&nowpage=1"
   }
  },
  "생활관 공지": {
