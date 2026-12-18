@@ -4,16 +4,16 @@
  },
  "__failures__": {
   "대학공지사항": {
-   "count": 2,
-   "notified": 0
+   "count": 3,
+   "notified": 1797554598.3334246
   },
   "생활관 공지": {
-   "count": 2,
-   "notified": 0
+   "count": 3,
+   "notified": 1797554640.4370477
   },
   "학사공지": {
-   "count": 2,
-   "notified": 0
+   "count": 3,
+   "notified": 1797554619.5645456
   }
  },
  "대학공지사항": {
