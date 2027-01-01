@@ -1,6 +1,6 @@
 """공지사항 게시판 감시.
 
-세 게시판(대학공지 / 학사공지 / 생활관공지)은 모두 같은 CMS 를 쓴다.
+두 게시판(대학공지 / 학사공지)은 같은 CMS 를 쓴다.
 목록 페이지의 링크는 전부 `?do=commonview...&bidx=숫자` 꼴이고, 상세
 페이지는 `table.tbl_view` 안에 제목·작성자·날짜·첨부파일·본문이 들어 있다.
 그래서 게시판마다 파서를 따로 두지 않고 하나로 처리한다.
@@ -9,7 +9,8 @@
   1. 목록에서 게시물 id(bidx) 를 뽑는다.
   2. 각 상세 페이지를 받아 제목·첨부·본문의 해시를 만든다.
   3. 지난번 해시와 비교해 새 글과 수정된 글을 찾는다.
-  4. 알림을 보내고, 보내기에 성공한 것만 상태에 기록한다.
+  4. 새 글만 알림을 보내고, 보내기에 성공한 것만 상태에 기록한다.
+     수정된 글은 알리지 않고 바뀐 내용만 조용히 기록한다(2027-01-01 요청).
 
 상세 페이지까지 받는 이유: 이 게시판에는 '수정일' 항목이 없다. 본문만
 고쳐도 목록에 보이는 제목·날짜는 그대로다. 목록만 봐서는 수정을 절대
@@ -688,7 +689,10 @@ def main() -> int:
 
     # 잘 도는 동안에는 이 자리를 비워 둔다. 값이 남아 있으면 그 내용이 계속
     # 바뀌면서 새 공지가 없는 날에도 state.json 커밋이 생긴다.
-    failures = dict(state.get(FAILURE_KEY, {}))
+    # 감시 목록에서 뺀 게시판의 실패 기록은 버린다. 남겨 두면 다시 성공할 일이
+    # 없어 생존 신호가 영영 "감시 이상" 으로 뜬다.
+    names = {b["name"] for b in boards}
+    failures = {k: v for k, v in state.get(FAILURE_KEY, {}).items() if k in names}
 
     failed = False
     for board in boards:
@@ -749,6 +753,10 @@ def main() -> int:
         # 알림을 먼저 보내고, 보내는 데 성공한 것만 상태에 남긴다. 순서를
         # 뒤집으면 전송이 실패했을 때 그 공지는 영영 다시 알려주지 않는다.
         for bidx, kind, record, detail in events:
+            if kind == "수정됨":
+                print(f"[{name}] 수정됨(알림 없이 기록만): {record['title'][:40]}")
+                fresh[bidx] = record
+                continue
             if notify.send(
                 format_message(kind, name, record, detail),
                 app_key,

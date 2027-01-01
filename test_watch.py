@@ -292,6 +292,37 @@ def test_blocks_shape():
         watch.load_keywords = real
 
 
+def test_edits_are_silent_and_removed_board_is_forgotten():
+    """수정은 알리지 않고 기록만 한다. 목록에서 뺀 게시판의 실패 기록은 버린다."""
+    names = ("load_json", "check_board", "save_state", "create_session", "HEARTBEAT")
+    real = {n: getattr(watch, n) for n in names}
+    real_send = watch.notify.send
+    sent, saved = [], {}
+    old = {"1": {"title": "글", "date": "", "hash": "a", "url": "u"}}
+    state = {"게시판": old, "__failures__": {"뺀 게시판": {"count": 9, "notified": 0}}}
+    edited = {"title": "글", "date": "", "hash": "b", "url": "u", "body": "고침"}
+    new = {"title": "새 글", "date": "", "hash": "c", "url": "u", "body": ""}
+    watch.load_json = lambda path, default: (
+        [{"name": "게시판", "url": "x"}] if path == watch.BOARDS_FILE
+        else state if path == watch.STATE_FILE else default)
+    watch.check_board = lambda *a: (
+        [("1", "수정됨", edited, "추가: 고침"), ("2", "새 글", new, "")], dict(old))
+    watch.save_state = saved.update
+    watch.create_session = lambda: None
+    watch.HEARTBEAT = False
+    watch.notify.send = lambda text, *a: sent.append(text) or True
+    try:
+        assert watch.main() == 0
+    finally:
+        for n, v in real.items():
+            setattr(watch, n, v)
+        watch.notify.send = real_send
+    assert sent == ["[새 공지] 게시판 — 새 글"], sent
+    # 수정본이 기록돼야 매번 다시 '수정됨' 으로 잡히지 않는다.
+    assert saved["게시판"]["1"]["hash"] == "b" and "2" in saved["게시판"], saved
+    assert "__failures__" not in saved, saved
+
+
 def test_merge_state():
     """push 가 거부됐을 때 두 기록을 합친다.
 

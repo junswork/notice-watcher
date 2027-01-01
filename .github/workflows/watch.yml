@@ -95,7 +95,6 @@ jobs:
           # Secret 을 이름으로 나열해 줘야만 넘겨준다.
           KAKAOWORK_APP_KEY_NOTICE: ${{ secrets.KAKAOWORK_APP_KEY_NOTICE }}
           KAKAOWORK_APP_KEY_MATTERS: ${{ secrets.KAKAOWORK_APP_KEY_MATTERS }}
-          KAKAOWORK_APP_KEY_HOUSING: ${{ secrets.KAKAOWORK_APP_KEY_HOUSING }}
           KAKAOWORK_APP_KEY_EPIC: ${{ secrets.KAKAOWORK_APP_KEY_EPIC }}
           # 에픽폴리오는 로그인이 필요하다. 통합 계정 아이디·비밀번호.
           EPIC_ID: ${{ secrets.EPIC_ID }}
